@@ -1,0 +1,33 @@
+[0m15:02:21.336939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c09e120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d6ebc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d6ebd90>]}
+
+
+============================== 15:02:21.350425 | 35c29cb1-588c-4b81-82fc-cadad51d4bdf ==============================
+[0m15:02:21.350425 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:02:21.350663 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'partial_parse': 'True', 'introspect': 'True', 'log_path': 'logs', 'printer_width': '80', 'static_parser': 'True', 'version_check': 'True', 'use_colors': 'True', 'log_format': 'default', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'debug': 'False', 'invocation_command': 'dbt init', 'write_json': 'True', 'quiet': 'False', 'profiles_dir': '/Users/fluke_papangkorn/.dbt', 'target_path': 'None'}
+[0m15:02:33.653954 [debug] [MainThread]: Starter project path: /Users/fluke_papangkorn/my_project/customer_insight/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m15:02:33.661671 [info ] [MainThread]: 
+Your new dbt project "customer_insight" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:02:33.662232 [info ] [MainThread]: Setting up your profile.
+[0m15:03:03.537179 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:03:03.537363 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:03:03.537460 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:06:48.248150 [info ] [MainThread]: Profile customer_insight written to /Users/fluke_papangkorn/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:06:48.249622 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 266.94302, "process_in_blocks": "0", "process_kernel_time": 0.581874, "process_mem_max_rss": "335085568", "process_out_blocks": "0", "process_user_time": 2.915887}
+[0m15:06:48.250802 [debug] [MainThread]: Command `dbt init` succeeded at 15:06:48.250679 after 266.94 seconds
+[0m15:06:48.251272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fbb9480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fb1f530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115c54d10>]}
+[0m15:06:48.251670 [debug] [MainThread]: Flushing usage events
+[0m15:06:50.892541 [debug] [MainThread]: An error was encountered while trying to flush usage events
